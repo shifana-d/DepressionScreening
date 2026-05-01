@@ -13,39 +13,3 @@
 ```bash
 npm install
 npm run dev
-```
-Open: **http://localhost:5173**
-
-## Project Structure
-
-```
-src/
-├── context/
-│   └── AppContext.jsx        # Global state (12 emotions, dual screening, mood log)
-├── pages/
-│   ├── AuthPage.jsx          # Login / signup
-│   ├── ChatPage.jsx          # AI chat + mood quick-log bar
-│   ├── ScreeningPage.jsx     # PHQ-9 + GAD-7 assessments
-│   ├── DashboardPage.jsx     # Charts + mood log history
-│   ├── TherapyPage.jsx       # 6 guided exercises
-│   ├── VoicePage.jsx         # Voice emotion analysis
-│   ├── NotificationsPage.jsx
-│   └── SettingsPage.jsx
-├── components/
-│   └── index.jsx             # Sidebar + ToastContainer
-├── services/
-│   └── aiService.js          # 12-emotion AI engine + PHQ-9 + GAD-7
-└── styles/
-    └── main.css
-
-## Demo Login
-Click "Continue with Demo" — no signup needed.
-
-## Emotion Categories (12 total)
-Happy · Sad · Stressed · Anxious · Angry · Grieving · Lonely · Numb · Burnt out · Hopeless · Overwhelmed · Neutral
-
-## Crisis Detection Levels
-1 → Gentle acknowledgment
-2 → Concerned check-in + helpline suggestion
-3 → Strong encouragement to call crisis line
-4 → Emergency — immediate action requested
